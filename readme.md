@@ -1,6 +1,5 @@
-# AgentSync - Task Distribution System
-
-AgentSync is a MERN stack application that allows an admin to manage agents and distribute tasks. Agents can log in to see their assigned tasks and mark them as completed.  
+ Task Distribution System
+MERN stack application that allows an admin to manage agents and distribute tasks. Agents can log in to see their assigned tasks and mark them as completed.  
 
 ---
 
@@ -23,8 +22,7 @@ root/
 │ ├─ package.json
 │ └─ ...
 
-yaml
-Copy code
+
 
 ---
 
